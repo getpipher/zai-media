@@ -1,0 +1,55 @@
+{
+  "name": "@getpipher/zai-media",
+  "version": "0.1.0",
+  "description": "Z.AI media tools for Pi — generate images and OCR documents via GLM models, exposed as agent-invokable tools (the tool-adapter pattern for non-chat models).",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-coding-agent",
+    "zai",
+    "z.ai",
+    "glm",
+    "glm-image",
+    "glm-ocr",
+    "image-generation",
+    "ocr",
+    "vision",
+    "ai-tools"
+  ],
+  "license": "MIT",
+  "author": "RECTOR <rector@rectorspace.com>",
+  "homepage": "https://github.com/getpipher/zai-media",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/getpipher/zai-media.git"
+  },
+  "bugs": {
+    "url": "https://github.com/getpipher/zai-media/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "index.ts",
+    "client.ts",
+    "tools",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-ai": { "optional": false },
+    "@earendil-works/pi-coding-agent": { "optional": false },
+    "typebox": { "optional": false }
+  }
+}

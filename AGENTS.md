@@ -4,7 +4,7 @@
 
 > Z.AI media tools for [Pi](https://github.com/earendil-works/pi-coding-agent) — generate images and OCR documents via GLM models, exposed as agent-invokable tools. pi-package. MIT.
 
-**Org context:** getpipher is the Pi coding-agent ecosystem. No GitLab mirror for getpither.
+**Org context:** getpipher is the Pi coding-agent ecosystem. No GitLab mirror for getpipher.
 
 ## What
 
